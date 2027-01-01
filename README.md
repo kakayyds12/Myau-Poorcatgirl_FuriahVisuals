@@ -27,3 +27,5 @@ jar 体积这么大是因为塞了主界面的动态背景mp4（1080P 60FPS）
 DeepSeekv4.1
 ChatGPT5.6sol
 Opus5.5
+
+此分支把FuriahVisuals 1.3.0视觉端加入进去 新增了一些没啥用的功能
