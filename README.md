@@ -32,8 +32,8 @@ Opus5.5
 此分支把FuriahVisuals 1.3.0视觉端加入进去 新增了一些没啥用的功能
 
 ## kakayyds12的鸣谢
-deepseek v4.1flash
-kimi v3.2flash
+deepseek 4.1flash
+kimi 3.2flash
 
 ## kakayyds12的声明
 爱党，爱国，爱人民
