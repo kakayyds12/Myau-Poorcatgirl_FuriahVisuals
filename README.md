@@ -28,7 +28,7 @@ DeepSeekv4.1
 ChatGPT5.6sol
 Opus5.5
 
-## 分割线 ##
+## 分割线---------------------------
 
 ## kakayyds12的更新
 此分支把FuriahVisuals 1.3.0视觉端加入进去 新增了一些没啥用的功能
