@@ -44,5 +44,5 @@ kimi 3.2flash
 本系列作品仅供学习研究，使用者的任何行为与应用作者无关，请在24小时内删除本应用 [下载代表同意本协议]
 若有侵权违法行为,请联系我删除内容TG:@asukakanb666
 
-录制视频请附带本项目链接(https://github.com/kakayyds12/Myau-Poorcatgirl_FuriahVisuals)谢谢。
+录制视频请附带本项目链接 (https://github.com/kakayyds12/Myau-Poorcatgirl_FuriahVisuals) 谢谢。
 
